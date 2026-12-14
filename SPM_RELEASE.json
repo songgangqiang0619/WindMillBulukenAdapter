@@ -1,20 +1,20 @@
 {
   "package": {
     "arm64_simulator": true,
-    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/product/sha256/7ae5df769e85a5fcf876b570e9c2f6d938e100b456a5a262263b538e4da8f918/WindMillBulukenAdapter.xcframework.zip",
+    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/product/sha256/e454e28961f22b4097d90a2f736fe9036b3c2df648ae861b0971dcea467df33e/WindMillBulukenAdapter.xcframework.zip",
     "filename": "WindMillBulukenAdapter.xcframework.zip",
     "files": {
-      "Package.swift": "b3f8c4d97db67df2dc475e9077a2538ad806cefb333fddcec6a6af4bf8110a70",
+      "Package.swift": "f23c0bb74d05a9f42927fc91197d755be34a81bb221b42afc104938348e78d48",
       "Sources/BulukenAdapterSupport/Support.swift": "d408156cc2fa7468db6f33d96e8c968de02b4de48e05e9b43934092cf5e1174c"
     },
     "product": "BulukenAdapter",
     "repo": "WindMillBulukenAdapter-spm",
-    "sha256": "7ae5df769e85a5fcf876b570e9c2f6d938e100b456a5a262263b538e4da8f918",
-    "tag": "5.12.0",
+    "sha256": "e454e28961f22b4097d90a2f736fe9036b3c2df648ae861b0971dcea467df33e",
+    "tag": "5.12.1",
     "url": "https://github.com/songgangqiang0619/WindMillBulukenAdapter-spm.git"
   },
-  "plan_sha256": "49812a347a07c13b3666274544f043f71430ee5cf051b43ef9ec18905ffe6c5d",
+  "plan_sha256": "e9837251d0754b6a44f6fbfa737411885ce48e9f561a953cac7725245864c10e",
   "sdk_version": "5.12.0",
-  "source_commit": "8e07d620bec9418ea837bc7082a3f15e014fb9f6",
+  "source_commit": "da1ab55ef232822000058725bc298691c8d9b9b1",
   "status": "product"
 }
