@@ -1,4 +1,4 @@
-# WindMillBulukenAdapter-spm
+# WindMillBulukenAdapter
 
 Production tag `5.12.1` · Product `BulukenAdapter`.
 
